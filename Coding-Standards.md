@@ -6,7 +6,7 @@ _Coding Standards_
 
 _To Be Discussed_
 1. Prettier/style
-David's Proposal: Use Standard.js  https://standardjs.com/
+(David's Proposal): Use Standard.js  https://standardjs.com/
 Elliot mentioned this as a good option. It seems to require no configuration and therefore should be consistent and pretty easy to setup. (We actually had some issues working with Airbnb's prettier config) 
 
 
